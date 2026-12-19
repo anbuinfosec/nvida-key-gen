@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AnbuSoft NVIDIA NGC Key Generator",
+  "version": "1.0.0",
+  "description": "Generate NVIDIA NGC AI Playground API keys using your signed-in browser session.",
+  "permissions": ["clipboardWrite"],
+  "host_permissions": [
+    "https://api.ngc.nvidia.com/*",
+    "https://ngc.nvidia.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "AnbuSoft NVIDIA Key Generator",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

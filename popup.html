@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnbuSoft NVIDIA Key Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img src="icons/icon48.png" alt="AnbuSoft logo" class="logo">
+      <div>
+        <h1>AnbuSoft</h1>
+        <p>NVIDIA NGC Key Generator</p>
+      </div>
+    </header>
+
+    <div class="status" id="sessionStatus">
+      Checking NVIDIA session...
+    </div>
+
+    <section>
+      <div class="field-heading">
+        <label for="organization">Organization name or ID</label>
+        <button id="refreshOrg" class="text-button" type="button">
+          Refresh
+        </button>
+      </div>
+      <input
+        id="organization"
+        type="text"
+        placeholder="Detecting organization..."
+        autocomplete="off"
+      >
+      <p class="hint">Automatically detected from your NVIDIA session when possible.</p>
+    </section>
+
+    <section>
+      <label>API key name</label>
+      <div class="locked-value">
+        <span>AnbuSoft</span>
+        <span class="fixed-tag">FIXED</span>
+      </div>
+    </section>
+
+    <section>
+      <label for="expiry">Expiration date</label>
+      <input id="expiry" type="date">
+    </section>
+
+    <button id="generate" class="primary-button" type="button">
+      Generate API Key
+    </button>
+
+    <div id="message" class="message" role="status"></div>
+
+    <section id="resultSection" hidden>
+      <label for="apiKey">Generated API key</label>
+      <textarea id="apiKey" readonly rows="4"></textarea>
+      <button id="copyKey" class="secondary-button" type="button">
+        Copy API Key
+      </button>
+    </section>
+
+    <footer>
+      <span>Made with care by AnbuSoft</span>
+      <a href="https://t.me/AnbuSoft" target="_blank">
+        Join our Telegram channel
+      </a>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
